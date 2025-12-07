@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks - TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js" defer></script>
+</head>
+
+<body>
+    <div class="container app-container">
+        <div class="glass-panel">
+            <header class="header-actions">
+                <div class="user-profile">
+                    <div class="avatar" id="user-avatar">?</div>
+                    <div>
+                        <h2 id="greeting">Hello!</h2>
+                        <p style="font-size: 0.8rem; color: var(--text-muted); margin:0;" id="user-email">Loading...</p>
+                    </div>
+                </div>
+                <button id="logout-btn" class="btn-ghost" style="width: auto; margin-top: 0; padding: 0.8rem;">
+                    Sign Out
+                </button>
+            </header>
+
+            <div class="add-task-container">
+                <input type="text" id="task-input" placeholder="What needs to be done?">
+                <button id="add-task-btn" class="btn btn-primary add-btn">
+                    <span>+ Add</span>
+                </button>
+            </div>
+
+            <div class="task-filters" style="margin-bottom: 1rem; display: flex; gap: 1rem;">
+                <!-- Could add filters here later -->
+            </div>
+
+            <div id="task-list" class="task-list">
+                <!-- Tasks will be injected here -->
+                <div class="loading-overlay" id="initial-loader">
+                    <div class="loader"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
